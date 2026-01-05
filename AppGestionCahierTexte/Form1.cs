@@ -32,6 +32,14 @@ namespace AppGestionCahierTexte
         private void BtnSeConnecter_Click(object sender, EventArgs e)
         {
 
+            frmMDI f = new frmMDI();
+            f.Show();
+            this.Hide();
         }
     }
+
+
 }
+
+      
+

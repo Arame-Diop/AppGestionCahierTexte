@@ -92,5 +92,16 @@ namespace AppGestionCahierTexte
                 throw new NotImplementedException();
             }
         }
+
+        private class frmMatiere
+        {
+            public frmMDI MdiParent { get; internal set; }
+            public FormWindowState WindowState { get; internal set; }
+
+            internal void Show()
+            {
+                throw new NotImplementedException();
+            }
+        }
     }
 }

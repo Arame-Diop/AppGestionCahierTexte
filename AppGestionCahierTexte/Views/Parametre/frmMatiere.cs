@@ -10,15 +10,27 @@ using System.Windows.Forms;
 
 namespace AppGestionCahierTexte.Vieuw.Parametre
 {
-    public partial class frmMatiere : Form
+    public partial class FrmMatiere : Form
     {
-        public frmMatiere()
+        public FrmMatiere()
         {
-            InitializeComponent();
+           // InitializeComponent();
         }
 
-        private void frmMatiere_Load(object sender, EventArgs e)
+        private void FrmMatiere_Load(object sender, EventArgs e)
         {
+
+        }
+
+        private void InitializeComponent()
+        {
+            this.SuspendLayout();
+            // 
+            // FrmMatiere
+            // 
+            this.ClientSize = new System.Drawing.Size(710, 447);
+            this.Name = "FrmMatiere";
+            this.ResumeLayout(false);
 
         }
     }
