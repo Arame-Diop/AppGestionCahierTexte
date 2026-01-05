@@ -1,4 +1,5 @@
-﻿using System;
+﻿using MySql.Data.EntityFramework;
+using System;
 using System.Collections.Generic;
 using System.Data.Entity;
 using System.Linq;
@@ -7,16 +8,33 @@ using System.Threading.Tasks;
 
 namespace AppGestionCahierTexte.Models
 {
-    public class BdCahierTexteContext: DbContext
+    [DbConfigurationType(typeof(MySqlEFConfiguration))]
+    public class BdCahierTexteContext : DbContext
     {
-public BdCahierTexteContext() : base("connCahierdetexte")
+        public BdCahierTexteContext() : base("connCahierdetexte")
         {
-
-
         }
+
         public DbSet<Matiere> Matieres { get; set; }
+        public DbSet<AnneeAcademique> AnneesAcademiques { get; set; }
+        public DbSet<Classe> Classes { get; set; }
+
+        public DbSet<CahierTexte> CahierTextes { get; set; }
+
+        public DbSet<DetailsMatiere> DetailsMatieres { get; set; }
+
+        public DbSet<ResponsableClasse> ResponsableClasses { get; set; }
+
+        public DbSet<Utilisateur> Utilisateurs { get; set; }
+
+        public DbSet<Professeur> Professeurs { get; set; }
+
+        public DbSet<Syllabus> Syllabuses { get; set; }
+
+        public DbSet<DetailsSyllabus> DetailsSyllabus { get; set; }
+
+        public DbSet<ChefDepartement> ChefDepartements { get; set; }
+
+
     }
-
-
 }
-

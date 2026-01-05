@@ -21,29 +21,29 @@ namespace AppGestionCahierTexte
             InitializeComponent();
         }
 
-        private void matiereToolStripMenuItem_Click(object sender, EventArgs e)
+        private void MatiereToolStripMenuItem_Click(object sender, EventArgs e)
         {
 
-            fermer();
+            //fermer();
             frmMatiere f = new frmMatiere();
             f.MdiParent = this;
             f.Show();
             f.WindowState = FormWindowState.Maximized;
         }
 
-        private void classesToolStripMenuItem_Click(object sender, EventArgs e)
+        private void ClassesToolStripMenuItem_Click(object sender, EventArgs e)
         {
 
-            fermer();
+            //fermer();
             frmClasse f = new frmClasse();
             f.MdiParent = this;
             f.Show();
             f.WindowState = FormWindowState.Maximized;
         }
 
-        private void anneesAcademiquesToolStripMenuItem_Click(object sender, EventArgs e)
+        private void AnneesAcademiquesToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            fermer();
+            Fermer();
             frmAnne_Academique f = new frmAnne_Academique();
             f.MdiParent = this;
             f.Show();
@@ -51,19 +51,19 @@ namespace AppGestionCahierTexte
 
         }
 
-        private void seDeconnecterToolStripMenuItem_Click(object sender, EventArgs e)
+        private void SeDeconnecterToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            frmConnexion f = new frmConnexion();
+            FrmConnexion f = new FrmConnexion();
             f.Show();
             this.Close();
         }
 
-        private void quitterToolStripMenuItem_Click(object sender, EventArgs e)
+        private void QuitterToolStripMenuItem_Click(object sender, EventArgs e)
         {
             Application.Exit();
         }
 
-        private void fermer()
+        private void Fermer()
         {
             Form[] charr = this.MdiChildren;
 
@@ -77,12 +77,20 @@ namespace AppGestionCahierTexte
             }
         }
 
-        private void frmMDI_Load(object sender, EventArgs e)
+        private void FrmMDI_Load(object sender, EventArgs e)
         {
             Computer myComputer = new Computer();
             this.Width = myComputer.Screen.Bounds.Width;
             this.Height = myComputer.Screen.Bounds.Height;
             this.Location = new Point(0, 0);
+        }
+
+        private class FrmConnexion
+        {
+            internal void Show()
+            {
+                throw new NotImplementedException();
+            }
         }
     }
 }

@@ -1,6 +1,6 @@
 ﻿namespace AppGestionCahierTexte
 {
-    partial class frmConnexion
+    partial class FrmConnexion
     {
         /// <summary>
         /// Variable nécessaire au concepteur.
@@ -77,7 +77,7 @@
             this.btnQuitter.TabIndex = 4;
             this.btnQuitter.Text = "&Quitter";
             this.btnQuitter.UseVisualStyleBackColor = true;
-            this.btnQuitter.Click += new System.EventHandler(this.btnQuitter_Click);
+            this.btnQuitter.Click += new System.EventHandler(this.BtnQuitter_Click);
             // 
             // btnSeConnecter
             // 
@@ -87,9 +87,9 @@
             this.btnSeConnecter.TabIndex = 3;
             this.btnSeConnecter.Text = "&Se connecter";
             this.btnSeConnecter.UseVisualStyleBackColor = true;
-            this.btnSeConnecter.Click += new System.EventHandler(this.button2_Click);
+            this.btnSeConnecter.Click += new System.EventHandler(this.BtnSeConnecter_Click);
             // 
-            // frmConnexion
+            // FrmConnexion
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -101,7 +101,7 @@
             this.Controls.Add(this.lblMotdepasse);
             this.Controls.Add(this.txtIdentifiant);
             this.Controls.Add(this.lblIdentifiant);
-            this.Name = "frmConnexion";
+            this.Name = "FrmConnexion";
             this.Text = "Gestion cahier texte";
             this.ResumeLayout(false);
             this.PerformLayout();

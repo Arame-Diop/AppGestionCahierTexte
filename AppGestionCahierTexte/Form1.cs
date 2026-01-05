@@ -10,23 +10,28 @@ using System.Windows.Forms;
 
 namespace AppGestionCahierTexte
 {
-    public partial class frmConnexion : Form
+    public partial class FrmConnexion : Form
     {
-        public frmConnexion()
+        public FrmConnexion()
         {
             InitializeComponent();
         }
 
-        private void button2_Click(object sender, EventArgs e)
+        private void Button2_Click(object sender, EventArgs e)
         {
             frmMDI frm = new frmMDI();
             frm.Show();
             this.Hide();
         }
 
-        private void btnQuitter_Click(object sender, EventArgs e)
+        private void BtnQuitter_Click(object sender, EventArgs e)
         {
             Application.Exit();
+        }
+
+        private void BtnSeConnecter_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

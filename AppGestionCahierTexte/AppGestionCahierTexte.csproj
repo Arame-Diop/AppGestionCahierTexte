@@ -127,8 +127,27 @@
     <Compile Include="frmMDI.Designer.cs">
       <DependentUpon>frmMDI.cs</DependentUpon>
     </Compile>
+    <Compile Include="Migrations\202601050000134_FixAnneeAcademiqueIdentity.cs" />
+    <Compile Include="Migrations\202601050000134_FixAnneeAcademiqueIdentity.Designer.cs">
+      <DependentUpon>202601050000134_FixAnneeAcademiqueIdentity.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202601050006254_FixMatiereIdentity.cs" />
+    <Compile Include="Migrations\202601050006254_FixMatiereIdentity.Designer.cs">
+      <DependentUpon>202601050006254_FixMatiereIdentity.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\Configuration.cs" />
+    <Compile Include="Models\AnneeAcademique.cs" />
     <Compile Include="Models\BdCahierTexteContext.cs" />
+    <Compile Include="Models\CahierTexte.cs" />
+    <Compile Include="Models\ChefDepartement.cs" />
+    <Compile Include="Models\Classe.cs" />
+    <Compile Include="Models\DetailsMatiere.cs" />
+    <Compile Include="Models\DetailsSyllabus.cs" />
     <Compile Include="Models\Matiere.cs" />
+    <Compile Include="Models\Professeur.cs" />
+    <Compile Include="Models\ResponsableClasse.cs" />
+    <Compile Include="Models\Syllabus.cs" />
+    <Compile Include="Models\Utilisateur.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Views\Parametre\frmAnne Academique.cs">
@@ -156,6 +175,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="frmMDI.resx">
       <DependentUpon>frmMDI.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202601050000134_FixAnneeAcademiqueIdentity.resx">
+      <DependentUpon>202601050000134_FixAnneeAcademiqueIdentity.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202601050006254_FixMatiereIdentity.resx">
+      <DependentUpon>202601050006254_FixMatiereIdentity.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

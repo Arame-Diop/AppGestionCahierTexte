@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -10,6 +11,7 @@ namespace AppGestionCahierTexte.Models
     public class Matiere
     {
         [Key]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
         public int  IdMatiere { get; set; }
 
         [Required, MaxLength(200)]
@@ -17,5 +19,8 @@ namespace AppGestionCahierTexte.Models
 
         [Required]
         public int?  VolumeHoraireMatiere  { get; set; }
+
+        [Required, MaxLength(80)]
+        public string Niveau { get; set; }
     }
 }

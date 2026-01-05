@@ -66,14 +66,14 @@
             this.seDeconnecterToolStripMenuItem.Name = "seDeconnecterToolStripMenuItem";
             this.seDeconnecterToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
             this.seDeconnecterToolStripMenuItem.Text = "&Se deconnecter";
-            this.seDeconnecterToolStripMenuItem.Click += new System.EventHandler(this.seDeconnecterToolStripMenuItem_Click);
+            this.seDeconnecterToolStripMenuItem.Click += new System.EventHandler(this.SeDeconnecterToolStripMenuItem_Click);
             // 
             // quitterToolStripMenuItem
             // 
             this.quitterToolStripMenuItem.Name = "quitterToolStripMenuItem";
             this.quitterToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
             this.quitterToolStripMenuItem.Text = "&Quitter";
-            this.quitterToolStripMenuItem.Click += new System.EventHandler(this.quitterToolStripMenuItem_Click);
+            this.quitterToolStripMenuItem.Click += new System.EventHandler(this.QuitterToolStripMenuItem_Click);
             // 
             // parametresToolStripMenuItem
             // 
@@ -90,21 +90,21 @@
             this.matiereToolStripMenuItem.Name = "matiereToolStripMenuItem";
             this.matiereToolStripMenuItem.Size = new System.Drawing.Size(284, 34);
             this.matiereToolStripMenuItem.Text = "&Matiere";
-            this.matiereToolStripMenuItem.Click += new System.EventHandler(this.matiereToolStripMenuItem_Click);
+            this.matiereToolStripMenuItem.Click += new System.EventHandler(this.MatiereToolStripMenuItem_Click);
             // 
             // classesToolStripMenuItem
             // 
             this.classesToolStripMenuItem.Name = "classesToolStripMenuItem";
             this.classesToolStripMenuItem.Size = new System.Drawing.Size(284, 34);
             this.classesToolStripMenuItem.Text = "&Classes";
-            this.classesToolStripMenuItem.Click += new System.EventHandler(this.classesToolStripMenuItem_Click);
+            this.classesToolStripMenuItem.Click += new System.EventHandler(this.ClassesToolStripMenuItem_Click);
             // 
             // anneesAcademiquesToolStripMenuItem
             // 
             this.anneesAcademiquesToolStripMenuItem.Name = "anneesAcademiquesToolStripMenuItem";
             this.anneesAcademiquesToolStripMenuItem.Size = new System.Drawing.Size(284, 34);
             this.anneesAcademiquesToolStripMenuItem.Text = "&Annees Academiques";
-            this.anneesAcademiquesToolStripMenuItem.Click += new System.EventHandler(this.anneesAcademiquesToolStripMenuItem_Click);
+            this.anneesAcademiquesToolStripMenuItem.Click += new System.EventHandler(this.AnneesAcademiquesToolStripMenuItem_Click);
             // 
             // frmMDI
             // 
@@ -117,7 +117,7 @@
             this.MainMenuStrip = this.menuStrip1;
             this.Name = "frmMDI";
             this.Text = "Gestion Cahier De Texte::";
-            this.Load += new System.EventHandler(this.frmMDI_Load);
+            this.Load += new System.EventHandler(this.FrmMDI_Load);
             this.menuStrip1.ResumeLayout(false);
             this.menuStrip1.PerformLayout();
             this.ResumeLayout(false);
